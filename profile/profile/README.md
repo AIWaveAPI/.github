@@ -4,9 +4,9 @@
 
 **One OpenAI-compatible API for Chinese AI models — and AI video.**
 
-[![Routes](https://img.shields.io/badge/public%20rate%20card-97%20routes-blue)](https://aiwave.live/api/pricing)
-[![Families](https://img.shields.io/badge/Chinese%20families-10-blue)](https://aiwave.live/models)
-[![Video](https://img.shields.io/badge/public%20video%20routes-13-purple)](https://aiwave.live/models)
+[![Listed IDs](https://img.shields.io/badge/model%20IDs-62-blue)](https://aiwave.live/api/pricing)
+[![Families](https://img.shields.io/badge/Chinese%20families-8-blue)](https://aiwave.live/models)
+[![Video](https://img.shields.io/badge/video%20IDs-13-purple)](https://aiwave.live/models)
 [![Docs](https://img.shields.io/badge/docs-quickstart-blue)](https://aiwave.live/docs/quickstart)
 
 </div>
@@ -15,12 +15,13 @@
 
 ## What is AIWave?
 
-AIWave is an OpenAI-compatible API that serves **97 public routes** across
-**10 Chinese AI model families** — DeepSeek, GLM, Kimi, Qwen, Doubao, StepFun,
-Xiaomi MiMo, MiniMax, Kling and Wan — plus Claude coding-team and other
-international routes, and **13 public video-generation routes**. One key and
-one endpoint; the model ID is a parameter. Every catalog number on this page
-is checked against [`https://aiwave.live/api/pricing`](https://aiwave.live/api/pricing),
+AIWave is an OpenAI-compatible API that lists **62 model IDs on the public rate card** across
+**8 Chinese AI model families** (10 across all account groups) — DeepSeek, GLM, Kimi, Qwen,
+Doubao, StepFun, Xiaomi MiMo and MiniMax — plus Claude coding-team and other
+international model IDs, and **13 video routes on paid account groups** (Kling, Wan,
+Seedance, Hailuo). One key and
+one endpoint; the model ID is a parameter. The listed-ID and family counts on this page
+are checked against [`https://aiwave.live/api/pricing`](https://aiwave.live/api/pricing),
 which needs no key. Dated USD rates are at [aiwave.live/pricing](https://aiwave.live/pricing).
 
 ```python
@@ -72,7 +73,7 @@ This is a lookup table, not a benchmark or a review.
 | `kimi k3`, `kimi review` | `kimi-k3`, `kimi-k2.7-code-highspeed`, `kimi-k2.6` | Moonshot long-context and coding routes; we publish availability, not benchmarks |
 | `chinese ai api pricing 2026` | — | [Dated USD rates](https://aiwave.live/pricing), or `scripts/cost.py` in the quickstart repo to estimate a workload |
 | `chinese embedding models` | `qwen3.7-text-embedding` | Embedding route on the same endpoint |
-| `kling`, `seedance`, `hailuo`, `wan` video | `kling-v3`, `kling-video-o1`, `doubao-seedance-2-5-260628`, `MiniMax-Hailuo-2.3`, `wan3.0-video` | Video routes on the public card |
+| `kling`, `seedance`, `hailuo`, `wan` video | `kling-v3`, `kling-video-o1`, `doubao-seedance-2-5-260628`, `MiniMax-Hailuo-2.3`, `wan3.0-video` | Video IDs on paid account groups |
 
 To confirm a model is currently on the card:
 
