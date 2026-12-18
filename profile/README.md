@@ -4,7 +4,7 @@
 
 **One OpenAI-compatible API for Chinese AI models — and AI video.**
 
-[![Listed IDs](https://img.shields.io/badge/model%20IDs-59-blue)](https://aiwave.live/api/pricing)
+[![Listed IDs](https://img.shields.io/badge/model%20IDs-62-blue)](https://aiwave.live/api/pricing)
 [![Families](https://img.shields.io/badge/Chinese%20families-8-blue)](https://aiwave.live/models)
 [![Video](https://img.shields.io/badge/video%20IDs-13-purple)](https://aiwave.live/models)
 [![Docs](https://img.shields.io/badge/docs-quickstart-blue)](https://aiwave.live/docs/quickstart)
@@ -15,7 +15,7 @@
 
 ## What is AIWave?
 
-AIWave is an OpenAI-compatible API that lists **59 model IDs on the public rate card** across
+AIWave is an OpenAI-compatible API that lists **62 model IDs on the public rate card** across
 **8 Chinese AI model families** (10 across all account groups) — DeepSeek, GLM, Kimi, Qwen,
 Doubao, StepFun, Xiaomi MiMo and MiniMax — plus Claude coding-team and other
 international model IDs, and **13 video routes on paid account groups** (Kling, Wan,
